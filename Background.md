@@ -1,4 +1,3 @@
-# Background
 The mJackets API is a collaborative effort among the RoboJackets competitive robotic teams at the Georgia Institute of Technology to provide a common platform for STM32 MCU firmware development.
 
  There are several features that were targeted in the development of this API:
