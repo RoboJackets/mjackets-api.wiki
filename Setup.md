@@ -1,5 +1,3 @@
-# Setup
-
 This guide explains all of the steps needed to setup your computer for developing mJacket API based firmware. 
 
 ## Table of Contents
