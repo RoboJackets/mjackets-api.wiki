@@ -32,7 +32,7 @@ If you do not want to use the install script, you can setup your project manuall
 5. Inside of the mjackets-api directory, run `git submodule init && git submodule update` again to download all of the API's submodules.
 
 ## Development Environment Setup
-In order to generate a build system and compile firmware, you need several packages on your computer including the arm-none-eabi toolchain, git, and CMake. Follow the below instructions to setup these packages on your computer.
+In order to generate a build system and compile firmware, you need several packages on your computer including the ARM toolchain, git, and CMake. Follow the below instructions to setup these packages on your computer.
 
 ### Windows
 #### Automated Setup
@@ -50,13 +50,13 @@ Run the appropriate setup script from the UTIL directory for your operating syst
 Download all the nessesary packages using: 
 ###### For Ubuntu < 20.04LTS
 ```shell
-apt-get update && apt-get install ccache doxygen clang-format-3.9 python3-pip python3-setuptools gcc-arm-none-eabi
+apt-get update && apt-get install ccache doxygen git clang-format-3.9 python3-pip python3-setuptools gcc-arm-none-eabi
 ```
 You will need to install CMake manually as the minimum required version of CMake (3.14) for the mJackets API is not available for Ubuntu versions less than 20.04LTS through the apt repos. You can download the binaries from `https://cmake.org/download/` and then follow the instructions in `https://cmake.org/install/` to install the program. Check to make sure CMake is available from PATH using `cmake --version` in the command terminal. 
 
 ###### For Ubuntu >= 20.04LTS
 ```shell
-apt-get update && apt-get install cmake ccache doxygen clang-format-3.9 python3-pip python3-setuptools gcc-arm-none-eabi
+apt-get update && apt-get install cmake ccache doxygen git clang-format-3.9 python3-pip python3-setuptools gcc-arm-none-eabi
 ```
 
 
