@@ -1,6 +1,6 @@
 This guide explains all of the steps needed to setup your computer for developing mJacket API based firmware. 
 
-## Table of Contents
+## Contents
 * [Project Setup](https://github.com/RoboJackets/mjackets-api/wiki/Setup#project-setup)
     * [Automated Setup](https://github.com/RoboJackets/mjackets-api/wiki/Setup#automated-setup)
     * [Manual Setup](https://github.com/RoboJackets/mjackets-api/wiki/Setup#manual-setup)
