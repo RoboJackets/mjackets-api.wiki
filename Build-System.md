@@ -5,8 +5,8 @@ CMake, which is an open-source system that manages the firmware build process, w
 
 ## Modern CMake
 The mJackets API uses what is called Modern CMake, which is technically CMake version 3.0 and greater. Modern CMake takes a different approach than traditional CMake, and is much more streamlined and efficient. Below are some detailed references on Modern CMake and best practices:
-* https://cliutils.gitlab.io/modern-cmake/
-* https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1
+* [GitLab - Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
+* [Effective Modern CMake](https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1)
 
 The mJacket's API incorporates many of the functionalities of Modern CMake such as:
 * Interface libraries
