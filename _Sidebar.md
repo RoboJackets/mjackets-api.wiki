@@ -1,4 +1,5 @@
 * [**Background**](https://github.com/RoboJackets/mjackets-api/wiki/Background)
+* [**API Structure**](https://github.com/RoboJackets/mjackets-api/wiki/API-Structure)
 * [**Setup**](https://github.com/RoboJackets/mjackets-api/wiki/Setup)
 * [**Build System**](https://github.com/RoboJackets/mjackets-api/wiki/Build-System)
 * [**Contributing Guide**](https://github.com/RoboJackets/mjackets-api/wiki/Contributing-Guide)
