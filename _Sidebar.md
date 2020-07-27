@@ -2,4 +2,5 @@
 * [**API Structure**](https://github.com/RoboJackets/mjackets-api/wiki/API-Structure)
 * [**Setup**](https://github.com/RoboJackets/mjackets-api/wiki/Setup)
 * [**Build System**](https://github.com/RoboJackets/mjackets-api/wiki/Build-System)
+    * [**Project Configuration**](https://github.com/RoboJackets/mjackets-api/wiki/Configuring-CMake-for-Your-Project)
 * [**Contributing Guide**](https://github.com/RoboJackets/mjackets-api/wiki/Contributing-Guide)
